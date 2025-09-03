@@ -1,0 +1,103 @@
+body {
+    font-family: 'Inter', 'Segoe UI', sans-serif;
+    background-color: #f4f7f9;
+    padding: 40px;
+    color: #2c3e50;
+}
+
+h1 {
+    color: #1a1a1a;
+    margin-bottom: 24px;
+    font-weight: 600;
+    font-size: 28px;
+}
+
+table {
+    width: 100%;
+    background-color: #ffffff;
+    border-collapse: collapse;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+th, td {
+    padding: 14px 16px;
+    border-bottom: 1px solid #e6e6e6;
+    text-align: left;
+    font-size: 15px;
+}
+
+th {
+    background-color: #f9fafb;
+    font-weight: 600;
+    color: #333;
+    text-transform: uppercase;
+    font-size: 13px;
+    letter-spacing: 0.5px;
+}
+
+tr:hover td {
+    background-color: #f3f7ff;
+}
+
+/* Botones con degradado morado animado */
+a.button, button {
+    background: linear-gradient(270deg, #7c3aed, #9333ea, #a855f7, #8b5cf6);
+    background-size: 600% 600%;
+    color: #fff;
+    padding: 10px 16px;
+    text-decoration: none;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 500;
+    display: inline-block;
+    transition: all 0.3s ease;
+    animation: gradientAnimation 6s ease infinite;
+}
+
+a.button:hover, button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(139, 92, 246, 0.3);
+}
+
+/* Animación del degradado */
+@keyframes gradientAnimation {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* Formulario */
+form label {
+    display: block;
+    margin-top: 12px;
+    font-weight: 500;
+    color: #444;
+}
+
+form input {
+    width: 100%;
+    padding: 10px 12px;
+    margin-top: 6px;
+    margin-bottom: 14px;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    font-size: 14px;
+    transition: all 0.3s ease;
+    outline: none;
+}
+
+/* Animación al enfocar input */
+form input:focus {
+    border-color: #7c3aed;
+    box-shadow: 0 0 0 3px rgba(124, 58, 237, 0.2);
+    transform: scale(1.02);
+    background-color: #f5f3ff;
+}
+
+
+
+
